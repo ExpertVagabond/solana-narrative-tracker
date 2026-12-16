@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T05:38:02.916735+00:00",
+  "generated_at": "2026-12-16T03:37:50.348211+00:00",
   "analysis": {
-    "analysis_date": "2026-12-02T05:38:02.916385+00:00",
+    "analysis_date": "2026-12-16T03:37:50.347912+00:00",
     "period": "Current fortnight",
     "executive_summary": "Analysis pending \u2014 raw signals collected successfully.",
     "narratives": [],
-    "raw_digest": "## ONCHAIN SIGNALS\nSolana TVL: $4,650,925,039\n  14d change: -1.3%\n  30d change: -13.9%\n\nTop protocols by TVL movement (7d):\n  BitKan (CEX): TVL $38,054,105, 7d: +60.2%, 1d: +52.5%\n  Jupiter Offerbook (Lending): TVL $2,872,780, 7d: +54.4%, 1d: +2.9%\n  Bitunix (CEX): TVL $378,688,588, 7d: +51.7%, 1d: +0.5%\n  Helius Staked SOL (Liquid Staking): TVL $42,060,797, 7d: -38.8%, 1d: -0.1%\n  Privacy Cash (Privacy): TVL $1,757,728, 7d: +37.4%, 1d: +0.0%\n  HashKey Global (CEX): TVL $5,335,537, 7d: -36.1%, 1d: -22.2%\n  Poloniex (CEX): TVL $1,604,671,142, 7d: -27.4%, 1d: -27.2%\n  StandX Bridge (Canonical Bridge): TVL $2,683,415, 7d: -22.8%, 1d: -0.5%\n  Bitget SOL (Liquid Staking): TVL $35,496,685, 7d: +18.7%, 1d: +13.0%\n  KuCoin (CEX): TVL $2,566,979,399, 7d: +17.4%, 1d: +0.7%\n  Exponent Risk Tranching (Yield): TVL $17,716,813, 7d: +13.3%, 1d: +0.4%\n  BitMart (CEX): TVL $3,508,202, 7d: +13.0%, 1d: +2.4%\n  Huma (RWA): TVL $403,280,029, 7d: +11.6%, 1d: +13.0%\n  Meteora DAMM V2 (Dexs): TVL $14,043,650, 7d: -11.5%, 1d: -0.5%\n  Hyperithm (Risk Curators): TVL $165,271,322, 7d: -10.2%, 1d: -0.7%\n\nTop yield opportunities:\n  raydium-amm WSOL-HSOL: APY 25.1% (30d avg: 229.3%), TVL $1,236,796\n  meteora-damm-v2 XFEE-SOL: APY 76.0% (30d avg: 215.8%), TVL $503,114\n  raydium-amm NVDA-USDC: APY 157.4% (30d avg: 213.0%), TVL $793,789\n  meteora-dlmm ANT-USDC: APY 328.3% (30d avg: 183.9%), TVL $533,150\n  raydium-amm ANT-USDC: APY 254.4% (30d avg: 183.0%), TVL $2,829,917\n  raydium-amm ZEC-ZCAT: APY 166.8% (30d avg: 174.2%), TVL $583,250\n  orca-dex SOL-CARDS: APY 15.4% (30d avg: 169.3%), TVL $797,931\n  orca-dex ZEC-USDC: APY 205.5% (30d avg: 162.2%), TVL $3,248,232\n  meteora-dlmm SOL-HYPE: APY 124.8% (30d avg: 151.4%), TVL $730,336\n  orca-dex WECX-USDC: APY 99.2% (30d avg: 143.6%), TVL $964,143\n\nNetwork TPS (avg): 1063\n\n## DEVELOPER SIGNALS\nTrending new Solana repos (last 30 days):\n  Wangdev0/ebti: \u26051160 | TypeScript | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, a\n    topics: blockchain, cli, cryptocurrency, defi, ethereum\n  egretprairie62787/solana-bot-cli: \u2605590 | TypeScript | Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana\n    topics: pumpfun, sniper-bot, solana, solana-2026, solana-bot\n  Mata60/jupiter-trading-bot: \u2605462 | TypeScript | Jupiter Trading Bot, Jupiter Trading Bot Windows, Jupiter Trading Bot, Jupiter\n    topics: jupiter, jupiter-2026, jupiter-bot, jupiter-github, jupiter-portable\n  marblekilnwork/metamask-sniper-bot: \u2605376 | TypeScript | MetaMask, MetaMask Trading Bot, MetaMask Sniper Bot Copy Trade MEV CLI, Metamask Sniper Bot Open Sou\n    topics: bot, bundler, cli, copy-trading, crypto-bot\n  Hayden72/meteora-sniper-bot: \u2605316 | TypeScript | Meteora Sniper Bot, Meteora Sniper Bot Windows, Meteora Sniper Bot, Meteora\n    topics: meteora, meteora-2026, meteora-bot, meteora-github, meteora-portable\n  submoduleharbor/bullx-sniper-bot: \u2605277 | TypeScript | Bullx Sniper Bot, Bullx Sniper Bot Windows, Bullx Sniper Bot, BullX\n    topics: bullx, bullx-2026, bullx-bot, bullx-github, bullx-portable\n  gable81/gmgn-sniper-bot-mev-x64: \u2605264 | TypeScript | GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sn\n    topics: bot, bundler, cli, copy-trading, crypto-bot\n  xenonindex/photon-sol-mev-bot: \u2605260 | TypeScript | Photon Sol Mev Bot, Photon Sol Mev Bot Windows, Photon Sol Mev Bot, Photon Sol\n    topics: photon, photon-sol, photon-sol-2026, photon-sol-bot, photon-sol-github\n  caddysystemd870/bullx-neo-bot-cli: \u2605234 | TypeScript | BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot\n    topics: bot, bullx, bullx-neo, bullx-neo-2026, bullx-neo-bot\n  parrish53/polymarket-mev-bot: \u2605232 | TypeScript | Polymarket Mev Bot, Polymarket Mev Bot Windows, Polymarket Mev Bot, Polymarket\n    topics: polymarket, polymarket-2026, polymarket-bot, polymarket-github, polymarket-mev-bot\n\nMost active repos (last 14 days):\n  kaizen-builds/claim: \u26050 | pushed: 2026-12-02\n  0xdungki/decoy: \u26050 | pushed: 2026-12-02\n  Drax3041-tech/solana-forensics-mcp: \u26050 | pushed: 2026-12-02\n  abaadi931/sol-desk: \u26050 | pushed: 2026-12-02\n  PrafullJ0shi/herd-of-top-traders: \u26050 | pushed: 2026-12-02\n  cocvn157/solguard-mcp-agent: \u26050 | pushed: 2026-12-02\n  403name/crypto-dev-helper: \u26050 | pushed: 2026-12-02\n  utm25090518-spec/PROYECTO-SOLANA-FINAL: \u26050 | pushed: 2026-12-02\n  aslfahim/stocks-race-24h-20261202-0400-boskong: \u26050 | pushed: 2026-12-02\n  adarshapadhan/padhan-paper-desk: \u26050 | pushed: 2026-12-02\n\nEcosystem topic breakdown:\n  defi: 5 repos, 30337 total stars\n  payments: 5 repos, 14747 total stars\n  ai agent: 5 repos, 13010 total stars\n  nft: 5 repos, 8609 total stars\n  mobile: 5 repos, 3713 total stars\n  depin: 5 repos, 1698 total stars\n  gaming: 5 repos, 939 total stars\n  rwa: 5 repos, 565 total stars\n  blink: 5 repos, 160 total stars\n  token-extensions: 5 repos, 105 total stars\n\n## MARKET SIGNALS\nSOL: $72.52\n  24h: -1.0%, 7d: +5.6%, 14d: -3.1%, 30d: -23.6%\n\nTop Solana ecosystem tokens (by market cap):\n  USDT: $0.9991, 7d: +0.0%, 14d: -0.0%\n  USDC: $0.9996, 7d: +0.0%, 14d: +0.0%\n  SOL: $72.5200, 7d: +5.0%, 14d: -2.7%\n  WBTC: $60034.0000, 7d: +1.2%, 14d: -6.7%\n  USDS: $1.0000, 7d: -0.0%, 14d: +0.0%\n  LINK: $8.9600, 7d: +2.0%, 14d: -2.7%\n  CBBTC: $60046.0000, 7d: +1.3%, 14d: -6.7%\n  USDE: $0.9994, 7d: -0.0%, 14d: +0.0%\n  USDG: $1.0000, 7d: +0.0%, 14d: +0.0%\n  USD1: $0.9988, 7d: -0.1%, 14d: +0.0%\n  USDY: $1.1500, 7d: +0.1%, 14d: +0.3%\n  PYUSD: $0.9999, 7d: +0.0%, 14d: +0.0%\n  USYC: $1.1500, 7d: +0.1%, 14d: +0.1%\n  PAXG: $3599.1700, 7d: +1.6%, 14d: -4.9%\n  BUIDL: $1.0000, 7d: +0.0%, 14d: +0.0%\n\nRelevant categories:\n  Real World Assets (RWA): mcap change 24h: -0.3%\n  Decentralized Finance (DeFi): mcap change 24h: -1.6%\n  Decentralized Exchange (DEX): mcap change 24h: -2.2%\n  Meme: mcap change 24h: -0.9%\n  Artificial Intelligence (AI): mcap change 24h: -2.6%\n  Chain Abstraction: mcap change 24h: -4.2%\n  RWA Protocol: mcap change 24h: -3.2%\n  Yield Farming: mcap change 24h: +1.7%\n  Cross-chain Communication: mcap change 24h: -3.7%\n  DePIN: mcap change 24h: -0.2%\n\n## SOCIAL & NEWS SIGNALS\nRecent ecosystem articles:\n  [Helius Blog] Agave 4.5 Update: All You Need to Know\n    A roundup of the most important features and performance upgrades in the Solana Agave 4.5 validator client release.\n  [Helius Blog] Introducing Solana Privacy Rings\n    Solana Privacy Rings enable programmable, fully onchain privacy solutions on Solana. Learn how it works and how to get started.\n  [Helius Blog] Introducing the Parsed Events Scan API\n    Scan any wallet on Solana using server-side filters for programs, instructions, token mint addresses, and only pay for what you scan.\n  [Helius Blog] Agave 4.4 Update: All You Need to Know\n    A roundup of the most important features and performance upgrades in the Solana Agave 4.4 validator client release.\n  [Helius Blog] The Price of Cheap Writes: How does RocksDB read?\n    RocksDB reads newest to oldest, stopping at the first version it finds. Learn how bloom filters, the block cache, and prefix seeks keep that search fa\n  [Helius Blog] Agave 4.3 Update: All You Need to Know\n    A roundup of the most important changes in the Solana Agave 4.3 validator client release, headlined by Alpenglow replacing TowerBFT with Votor.\n  [Helius Blog] Solana Transaction Versioning: Legacy, v0 and v1\n    How Solana's three transaction formats differ on the wire: legacy, v0 with Address Lookup Tables, and v1's 4,096-byte redesign with native resource co\n  [Helius Blog] Introducing the Parsed Events API and Parsed Streams\n    Get fully parsed transactions for over 3,600 Solana programs with the Parsed Events API and Parsed Streams.\n  [Helius Blog] Agave 4.2: The Migration Checklist\n    Learn about Agave 4.2 breaking changes and how to verify your integrations before mainnet feature gates activate.\n  [Helius Blog] What is an LSM Tree? The Log-Structured Merge Tree Explained\n    A complete walkthrough of the LSM tree and its write path\u2014memtable, WAL, and SST files\u2014including how to trace a single write on your own machine\n  [Jupiter] Jup.ag Borrow Lend Bugs and Phantom wallet compromise\n    Phantom Wallet Compromise via Jupiter Lend/Borrow Interaction\nIncident report submitted for review to Jupiter Exchange (jup.ag) \u2014 Lend/Borrow Protocol\n  [Jupiter] Swap quote changing before confirmation\n    Has anyone noticed Jupiter\u2019s swap quote changing slightly between slecting a token pair and reaching final confirmation screen? I understand prices an\n  [Jupiter] JUP FLYWHEEL, Growth \u2192 Demand \u2192 Scarcity \u2192 JUP\n    JUP FLYWHEEL\nJupiter is becoming much more than a DEX:\nJupnet \u2022 GUM \u2022 Lend \u2022 Perps \u2022 JupUSD \u2022 RWAs\nNow JUP must capture that growth.\nIf Jupiter wins, \n  [Jupiter] Proposal: Make JUP an Economic Membership Token \u2014 Staking Tiers, Fee Discounts, and a 70% Buyback-and-Burn\n    Strengthening JUP Utility and Value Accrual\nAs a JUP staker and long-term supporter of the Jupiter ecosystem, I would like to propose several ideas th\n  [Jupiter] Application Creation\n    I\u2019m creating an app and I need some guidance of who to contact from Jupiter to talk about it?\n            2 posts - 2 participants\n            Read fu\n\nCrypto news mentioning Solana:\n\nGovernance (open SIMDs):\n  withdraw SIMD-0602 (by 2501babe)\n  template: encourage authors to drill into details (by nagisa)\n  Entry timestamp (by ripatel-fd)\n  Amend SIMD-0326: define BLS signer indices (by sam0x17)\n  SIMD-0723: Remove Durable Nonces (by grod220)",
+    "raw_digest": "## ONCHAIN SIGNALS\nSolana TVL: $3,870,102,845\n  14d change: -17.1%\n  30d change: -18.7%\n\nTop protocols by TVL movement (7d):\n  Forward Industries SOL (Liquid Staking): TVL $24,582,294, 7d: -85.8%, 1d: -1.4%\n  VALR (CEX): TVL $129,614,666, 7d: +70.5%, 1d: -4.3%\n  Unitas USDu (Basis Trading): TVL $53,791,491, 7d: +54.1%, 1d: +3.6%\n  Mezzanine (Yield): TVL $10,231,656, 7d: +53.8%, 1d: +13.4%\n  Hylo Protocol (Dual-Token Stablecoin): TVL $11,825,966, 7d: -46.0%, 1d: -2.5%\n  ProBit Global (CEX): TVL $5,555,841, 7d: -39.7%, 1d: -38.4%\n  Bitvavo (CEX): TVL $291,176,325, 7d: -27.1%, 1d: -18.8%\n  Drift Staked SOL (Liquid Staking): TVL $93,833,480, 7d: -26.4%, 1d: -1.6%\n  Galaxy Curation (Risk Curators): TVL $301,983,620, 7d: +26.1%, 1d: +7.2%\n  Hylo LSTs (Liquid Staking): TVL $9,052,783, 7d: -25.4%, 1d: -1.8%\n  Sanctum Validator LSTs (Liquid Staking): TVL $701,581,427, 7d: -25.1%, 1d: -2.0%\n  Tothemoon (CEX): TVL $1,643,404, 7d: -21.5%, 1d: -68.0%\n  Jupiter Vaults (Onchain Capital Allocator): TVL $3,797,100, 7d: +19.3%, 1d: +1.3%\n  Stafi (Liquid Staking): TVL $2,559,642, 7d: -18.0%, 1d: -0.4%\n  HashKey Global (CEX): TVL $4,271,182, 7d: -18.0%, 1d: -1.0%\n\nTop yield opportunities:\n  meteora-dlmm MU-USDC: APY 93.2% (30d avg: 692.3%), TVL $3,704,260\n  orca-dex SOL-STONK: APY 119.1% (30d avg: 214.4%), TVL $923,777\n  orca-dex ZEC-USDC: APY 108.8% (30d avg: 198.9%), TVL $2,008,923\n  meteora-damm-v2 1WIN-SOL: APY 128.9% (30d avg: 185.6%), TVL $593,806\n  raydium-amm ANT-USDC: APY 208.2% (30d avg: 185.2%), TVL $3,196,898\n  orca-dex SOL-ZEC: APY 62.0% (30d avg: 156.2%), TVL $2,679,247\n  meteora-dlmm CBBTC-USDC: APY 82.5% (30d avg: 129.9%), TVL $1,293,042\n  raydium-amm SPCX-USDC: APY 72.1% (30d avg: 122.3%), TVL $2,370,678\n  orca-dex SOL-NEAR: APY 54.6% (30d avg: 121.0%), TVL $1,121,722\n  meteora-dlmm HYPE-USDC: APY 169.0% (30d avg: 120.6%), TVL $1,196,832\n\nNetwork TPS (avg): 1654\n\n## DEVELOPER SIGNALS\nTrending new Solana repos (last 30 days):\n  Wangdev0/ebti: \u26051149 | TypeScript | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, a\n    topics: blockchain, cli, cryptocurrency, defi, ethereum\n  mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen: \u2605176 | HTML | Solana Memecoin Pump Fun Volume Booster Befalen helps your community track and boost token activity\n    topics: booster, bot, bump, fun, gmgn\n  samrasmail681-sys/solana-pump-fun-sniper-bot: \u2605165 | HTML | Community-built Solana Pump.fun and Raydium sniper with Jito bundles, 0-block execution, anti-rug fi\n    topics: algorithmic-trading-quantitative, api-client, crypto-ai-2026, crypto-ai-agent, crypto-ai-desk\n  ademgokce1/solana-token-swap-tutorial: \u2605164 | HTML | Solana Token Swap Tutorial: Jupiter V6, Jito bundles, ALTs, dynamic fees\n    topics: astralane, async-rust, axiom-client, axiom-trade, bash\n  apexwukong23-lgtm/blockrazor-docs: \u2605163 | HTML | BlockRazor Docs: English Guide to Solana, BNB Smart Chain, and Ethereum Transaction Infrastructure\n    topics: backrun, base, blockchain, blockrazor, bnb-chain\n  qubitsolana/solanaqubit: \u2605143 | TypeScript | Solana Qubit payment backend, protected vault programs, and client SDK.\n  sumjainceo/bitcode: \u2605123 | Rust | Solana tokens encrypted to Bitcoin keys. Bitcoin-signed issuance, ElGamal-on-secp256k1 balances, BTC\n  setyamickala/airdrop-agent: \u2605122 | Python | Autonomous airdrop operator: identities, wallets, socials, testnets, quests, radar \u2014 guarded CLI + M\n    topics: airdrop, automation, cli, evm, mcp\n  groupatagde1982/cairnbook: \u2605115 | N/A | Private crypto portfolio tracker and tax ledger for Windows: all wallets and exchange accounts in on\n    topics: accounting, bitcoin, bookkeeping, cardano, cost-basis\n  blsssdsavip/ai-trading-desk: \u2605114 | Python | A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, \n    topics: ai-agents, ai-trading, algorithmic-trading, awesome-list, claude-code\n\nMost active repos (last 14 days):\n  Aethel369/solana-yield-farm-lean: \u26050 | pushed: 2026-12-16\n  canvascn00-crypto/solana-hourly-bars-sprint: \u26050 | pushed: 2026-12-16\n  benzplay/makefun-free-solana-hourly-2: \u26050 | pushed: 2026-12-16\n  janiyabautista613/solana-hourly-dec16b: \u26050 | pushed: 2026-12-16\n  freysiatiara/solana-washout-rotation-20261216: \u26050 | pushed: 2026-12-16\n  djimbo011/solana-tg-alerts: \u26050 | pushed: 2026-12-16\n  Joppy26/u-kestrel-forge-free-solana-hourly-cf30086b: \u26050 | pushed: 2026-12-16\n  carlosRebolled/Solana: \u26050 | pushed: 2026-12-16\n  ryukaa853/u-kestrel-forge-free-solana-hourly-cf30086b: \u26050 | pushed: 2026-12-16\n  PhiBao/lemon-lot: \u26050 | pushed: 2026-12-16\n\nEcosystem topic breakdown:\n  defi: 5 repos, 30654 total stars\n  payments: 5 repos, 14819 total stars\n  ai agent: 5 repos, 12744 total stars\n  nft: 5 repos, 8612 total stars\n  mobile: 5 repos, 3711 total stars\n  depin: 5 repos, 1071 total stars\n  gaming: 5 repos, 939 total stars\n  rwa: 5 repos, 590 total stars\n  blink: 5 repos, 159 total stars\n  token-extensions: 5 repos, 108 total stars\n\n## MARKET SIGNALS\nSOL: $55.78\n  24h: +0.9%, 7d: -5.6%, 14d: -22.8%, 30d: -22.7%\n\nTop Solana ecosystem tokens (by market cap):\n  USDT: $0.9990, 7d: -0.1%, 14d: -0.0%\n  USDC: $0.9995, 7d: -0.0%, 14d: +0.0%\n  SOL: $55.7800, 7d: -7.3%, 14d: -22.9%\n  USDS: $1.0000, 7d: +0.0%, 14d: +0.0%\n  LINK: $7.0500, 7d: -3.2%, 14d: -21.0%\n  WBTC: $44740.0000, 7d: -6.0%, 14d: -24.8%\n  CBBTC: $44731.0000, 7d: -6.0%, 14d: -24.8%\n  USDE: $0.9993, 7d: -0.0%, 14d: -0.0%\n  CC: $0.0736, 7d: +9.8%, 14d: +1.1%\n  USDG: $1.0000, 7d: -0.0%, 14d: +0.0%\n  PYUSD: $1.0000, 7d: -0.0%, 14d: +0.0%\n  USYC: $1.1500, 7d: +0.1%, 14d: +0.1%\n  USDY: $1.1600, 7d: -0.1%, 14d: +0.1%\n  BUIDL: $1.0000, 7d: +0.0%, 14d: +0.0%\n  USD1: $0.9989, 7d: -0.0%, 14d: +0.0%\n\nRelevant categories:\n  Real World Assets (RWA): mcap change 24h: +2.3%\n  Decentralized Finance (DeFi): mcap change 24h: +1.5%\n  Decentralized Exchange (DEX): mcap change 24h: +4.2%\n  Meme: mcap change 24h: -0.5%\n  Artificial Intelligence (AI): mcap change 24h: +2.8%\n  Chain Abstraction: mcap change 24h: +3.0%\n  Yield Farming: mcap change 24h: -5.5%\n  RWA Protocol: mcap change 24h: +2.0%\n  Cross-chain Communication: mcap change 24h: +2.5%\n  DePIN: mcap change 24h: +2.8%\n\n## SOCIAL & NEWS SIGNALS\nRecent ecosystem articles:\n  [Helius Blog] How Solana Is Going Post-Quantum: A Technical Overview\n    How Solana is preparing for quantum computers and AI cryptanalysis: the PQ Key Registry, Ed25519-PoKoS, Vector, and Quantumglow\n  [Helius Blog] Agave 4.5 Update: All You Need to Know\n    A roundup of the most important features and performance upgrades in the Solana Agave 4.5 validator client release.\n  [Helius Blog] Introducing Solana Privacy Rings\n    Solana Privacy Rings enable programmable, fully onchain privacy solutions on Solana. Learn how it works and how to get started.\n  [Helius Blog] Introducing the Parsed Events Scan API\n    Scan any wallet on Solana using server-side filters for programs, instructions, token mint addresses, and only pay for what you scan.\n  [Helius Blog] Agave 4.4 Update: All You Need to Know\n    A roundup of the most important features and performance upgrades in the Solana Agave 4.4 validator client release.\n  [Helius Blog] The Price of Cheap Writes: How does RocksDB read?\n    RocksDB reads newest to oldest, stopping at the first version it finds. Learn how bloom filters, the block cache, and prefix seeks keep that search fa\n  [Helius Blog] Agave 4.3 Update: All You Need to Know\n    A roundup of the most important changes in the Solana Agave 4.3 validator client release, headlined by Alpenglow replacing TowerBFT with Votor.\n  [Helius Blog] Solana Transaction Versioning: Legacy, v0 and v1\n    How Solana's three transaction formats differ on the wire: legacy, v0 with Address Lookup Tables, and v1's 4,096-byte redesign with native resource co\n  [Helius Blog] Introducing the Parsed Events API and Parsed Streams\n    Get fully parsed transactions for over 3,600 Solana programs with the Parsed Events API and Parsed Streams.\n  [Helius Blog] Agave 4.2: The Migration Checklist\n    Learn about Agave 4.2 breaking changes and how to verify your integrations before mainnet feature gates activate.\n  [Jupiter] Jup.ag Borrow Lend Bugs and Phantom wallet compromise\n    Phantom Wallet Compromise via Jupiter Lend/Borrow Interaction\nIncident report submitted for review to Jupiter Exchange (jup.ag) \u2014 Lend/Borrow Protocol\n  [Jupiter] Swap quote changing before confirmation\n    Has anyone noticed Jupiter\u2019s swap quote changing slightly between slecting a token pair and reaching final confirmation screen? I understand prices an\n  [Jupiter] JUP FLYWHEEL, Growth \u2192 Demand \u2192 Scarcity \u2192 JUP\n    JUP FLYWHEEL\nJupiter is becoming much more than a DEX:\nJupnet \u2022 GUM \u2022 Lend \u2022 Perps \u2022 JupUSD \u2022 RWAs\nNow JUP must capture that growth.\nIf Jupiter wins, \n  [Jupiter] Proposal: Make JUP an Economic Membership Token \u2014 Staking Tiers, Fee Discounts, and a 70% Buyback-and-Burn\n    Strengthening JUP Utility and Value Accrual\nAs a JUP staker and long-term supporter of the Jupiter ecosystem, I would like to propose several ideas th\n  [Jupiter] Application Creation\n    I\u2019m creating an app and I need some guidance of who to contact from Jupiter to talk about it?\n            2 posts - 2 participants\n            Read fu\n\nCrypto news mentioning Solana:\n\nGovernance (open SIMDs):\n  Amend SIMD-0676 to omit historical vote and root slots (by sam0x17)\n  amend 558: support multiple leaders (by topointon-jump)\n  SIMD-0759: Typed Transaction Signers (by deanmlittle)\n  withdraw SIMD-0602 (by 2501babe)\n  template: encourage authors to drill into details (by nagisa)",
     "meta": {
       "signals_analyzed": 180,
       "data_sources": [
@@ -20,233 +20,219 @@
   },
   "highlights": {
     "sol_price": {
-      "price_usd": 72.52,
-      "market_cap": 42977942005,
-      "volume_24h": 2207330797,
-      "change_24h": -1.03,
-      "change_7d": 5.6,
-      "change_14d": -3.13,
-      "change_30d": -23.56,
+      "price_usd": 55.78,
+      "market_cap": 33221210227,
+      "volume_24h": 2903074970,
+      "change_24h": 0.87,
+      "change_7d": -5.56,
+      "change_14d": -22.8,
+      "change_30d": -22.74,
       "ath": 293.31,
-      "ath_change_pct": -75.27
+      "ath_change_pct": -80.98
     },
     "tvl": {
-      "current_tvl": 4650925039,
-      "tvl_14d_ago": 4712691622,
-      "tvl_30d_ago": 5403764724,
-      "change_14d_pct": -1.31,
-      "change_30d_pct": -13.93,
+      "current_tvl": 3870102845,
+      "tvl_14d_ago": 4665476786,
+      "tvl_30d_ago": 4757855682,
+      "change_14d_pct": -17.05,
+      "change_30d_pct": -18.66,
       "data_points": [
         {
-          "date": 1793664000,
-          "tvl": 5403764724
-        },
-        {
-          "date": 1793750400,
-          "tvl": 5386729096
-        },
-        {
-          "date": 1793836800,
-          "tvl": 5533860075
-        },
-        {
-          "date": 1793923200,
-          "tvl": 5260256983
-        },
-        {
-          "date": 1794009600,
-          "tvl": 5225773566
-        },
-        {
-          "date": 1794096000,
-          "tvl": 5181957044
-        },
-        {
-          "date": 1794182400,
-          "tvl": 5094629624
-        },
-        {
-          "date": 1794268800,
-          "tvl": 5053655573
-        },
-        {
-          "date": 1794355200,
-          "tvl": 5029553547
-        },
-        {
-          "date": 1794441600,
-          "tvl": 5035755485
-        },
-        {
-          "date": 1794528000,
-          "tvl": 4999238530
-        },
-        {
-          "date": 1794614400,
-          "tvl": 4852812176
-        },
-        {
-          "date": 1794700800,
-          "tvl": 4623139657
-        },
-        {
-          "date": 1794787200,
-          "tvl": 4685268757
-        },
-        {
           "date": 1794873600,
-          "tvl": 4708934090
+          "tvl": 4757855682
         },
         {
           "date": 1794960000,
-          "tvl": 4798097699
+          "tvl": 4846940888
         },
         {
           "date": 1795046400,
-          "tvl": 4712691622
+          "tvl": 4761422325
         },
         {
           "date": 1795132800,
-          "tvl": 4711002707
+          "tvl": 4759709747
         },
         {
           "date": 1795219200,
-          "tvl": 4549711530
+          "tvl": 4598282074
         },
         {
           "date": 1795305600,
-          "tvl": 4595209180
+          "tvl": 4643359942
         },
         {
           "date": 1795392000,
-          "tvl": 4617460710
+          "tvl": 4665623707
         },
         {
           "date": 1795478400,
-          "tvl": 4634693799
+          "tvl": 4682847737
         },
         {
           "date": 1795564800,
-          "tvl": 4521957343
+          "tvl": 4568907134
         },
         {
           "date": 1795651200,
-          "tvl": 4581417778
+          "tvl": 4628400158
         },
         {
           "date": 1795737600,
-          "tvl": 4627855068
+          "tvl": 4674865210
         },
         {
           "date": 1795824000,
-          "tvl": 4611531778
+          "tvl": 4660801595
         },
         {
           "date": 1795910400,
-          "tvl": 4544997168
+          "tvl": 4594271196
         },
         {
           "date": 1795996800,
-          "tvl": 4588085507
+          "tvl": 4637373660
         },
         {
           "date": 1796083200,
-          "tvl": 4639711617
+          "tvl": 4687113411
         },
         {
           "date": 1796169600,
-          "tvl": 4650925039
+          "tvl": 4702319911
+        },
+        {
+          "date": 1796256000,
+          "tvl": 4665476786
+        },
+        {
+          "date": 1796342400,
+          "tvl": 4490237043
+        },
+        {
+          "date": 1796428800,
+          "tvl": 4002213430
+        },
+        {
+          "date": 1796515200,
+          "tvl": 4035417737
+        },
+        {
+          "date": 1796601600,
+          "tvl": 4181502356
+        },
+        {
+          "date": 1796688000,
+          "tvl": 4108922256
+        },
+        {
+          "date": 1796774400,
+          "tvl": 4145946368
+        },
+        {
+          "date": 1796860800,
+          "tvl": 4256378494
+        },
+        {
+          "date": 1796947200,
+          "tvl": 4028405502
+        },
+        {
+          "date": 1797033600,
+          "tvl": 3998371271
+        },
+        {
+          "date": 1797120000,
+          "tvl": 4004434512
+        },
+        {
+          "date": 1797206400,
+          "tvl": 4006810080
+        },
+        {
+          "date": 1797292800,
+          "tvl": 3876972516
+        },
+        {
+          "date": 1797379200,
+          "tvl": 3870102845
         }
       ]
     },
     "top_movers": [
       {
-        "name": "BitKan",
-        "category": "CEX",
-        "tvl": 38054105,
-        "change_1d": 52.55,
-        "change_7d": 60.25,
-        "chains": [
-          "Ethereum",
-          "Bitcoin",
-          "Tron",
-          "Binance",
-          "Solana",
-          "Polygon"
-        ],
-        "url": "https://bitkan.com/"
-      },
-      {
-        "name": "Jupiter Offerbook",
-        "category": "Lending",
-        "tvl": 2872780,
-        "change_1d": 2.91,
-        "change_7d": 54.44,
-        "chains": [
-          "Solana"
-        ],
-        "url": "https://offerbook.jup.ag"
-      },
-      {
-        "name": "Bitunix",
-        "category": "CEX",
-        "tvl": 378688588,
-        "change_1d": 0.46,
-        "change_7d": 51.73,
-        "chains": [
-          "Ethereum",
-          "Bitcoin",
-          "Tron",
-          "Ripple",
-          "Binance",
-          "Solana",
-          "Optimism",
-          "Avalanche",
-          "TON",
-          "Arbitrum",
-          "Base",
-          "Litecoin",
-          "Polygon",
-          "Cardano"
-        ],
-        "url": "https://www.bitunix.com"
-      },
-      {
-        "name": "Helius Staked SOL",
+        "name": "Forward Industries SOL",
         "category": "Liquid Staking",
-        "tvl": 42060797,
-        "change_1d": -0.08,
-        "change_7d": -38.78,
+        "tvl": 24582294,
+        "change_1d": -1.44,
+        "change_7d": -85.8,
         "chains": [
           "Solana"
         ],
-        "url": "https://www.helius.dev"
+        "url": "https://www.forwardindustries.com/"
       },
       {
-        "name": "Privacy Cash",
-        "category": "Privacy",
-        "tvl": 1757728,
-        "change_1d": 0.03,
-        "change_7d": 37.44,
+        "name": "VALR",
+        "category": "CEX",
+        "tvl": 129614666,
+        "change_1d": -4.3,
+        "change_7d": 70.55,
         "chains": [
-          "Solana",
-          "Base",
+          "Bitcoin",
           "Ethereum",
-          "Robinhood Chain",
-          "Binance"
+          "Ripple",
+          "Solana",
+          "Tron",
+          "Binance",
+          "Avalanche"
         ],
-        "url": "https://privacycash.org/"
+        "url": "https://valr.com/"
+      },
+      {
+        "name": "Unitas USDu",
+        "category": "Basis Trading",
+        "tvl": 53791491,
+        "change_1d": 3.56,
+        "change_7d": 54.06,
+        "chains": [
+          "Binance",
+          "Solana"
+        ],
+        "url": "https://app.unitas.so"
+      },
+      {
+        "name": "Mezzanine",
+        "category": "Yield",
+        "tvl": 10231656,
+        "change_1d": 13.45,
+        "change_7d": 53.77,
+        "chains": [
+          "Ethereum",
+          "Solana"
+        ],
+        "url": "https://mezz.finance/"
+      },
+      {
+        "name": "Hylo Protocol",
+        "category": "Dual-Token Stablecoin",
+        "tvl": 11825966,
+        "change_1d": -2.51,
+        "change_7d": -45.96,
+        "chains": [
+          "Solana"
+        ],
+        "url": "https://hylo.so"
       }
     ],
     "trending_repos": [
       {
         "name": "Wangdev0/ebti",
         "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-        "stars": 1160,
-        "forks": 132,
+        "stars": 1149,
+        "forks": 128,
         "language": "TypeScript",
         "created_at": "2026-11-30T16:12:36Z",
-        "updated_at": "2026-12-02T04:32:04Z",
+        "updated_at": "2026-12-15T00:24:21Z",
         "pushed_at": "2026-12-01T10:49:09Z",
         "url": "https://github.com/Wangdev0/ebti",
         "topics": [
@@ -261,122 +247,135 @@
           "trading",
           "typescript"
         ],
-        "open_issues": 7
+        "open_issues": 8
       },
       {
-        "name": "egretprairie62787/solana-bot-cli",
-        "description": "Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana",
-        "stars": 590,
-        "forks": 13,
-        "language": "TypeScript",
-        "created_at": "2026-11-30T04:27:26Z",
-        "updated_at": "2026-12-02T05:34:50Z",
-        "pushed_at": "2026-11-30T04:27:49Z",
-        "url": "https://github.com/egretprairie62787/solana-bot-cli",
-        "topics": [
-          "pumpfun",
-          "sniper-bot",
-          "solana",
-          "solana-2026",
-          "solana-bot",
-          "solana-bot-cli",
-          "solana-github",
-          "solana-portable",
-          "solana-pro",
-          "solana-sniper-bot",
-          "solana-trading-bot",
-          "solana-windows"
-        ],
-        "open_issues": 0
-      },
-      {
-        "name": "Mata60/jupiter-trading-bot",
-        "description": "Jupiter Trading Bot, Jupiter Trading Bot Windows, Jupiter Trading Bot, Jupiter",
-        "stars": 462,
-        "forks": 11,
-        "language": "TypeScript",
-        "created_at": "2026-11-30T04:19:01Z",
-        "updated_at": "2026-12-02T05:34:49Z",
-        "pushed_at": "2026-11-30T04:19:22Z",
-        "url": "https://github.com/Mata60/jupiter-trading-bot",
-        "topics": [
-          "jupiter",
-          "jupiter-2026",
-          "jupiter-bot",
-          "jupiter-github",
-          "jupiter-portable",
-          "jupiter-pro",
-          "jupiter-sniper-bot",
-          "jupiter-trading-bot",
-          "jupiter-windows",
-          "solana",
-          "solana-bot",
-          "solana-trading-bot"
-        ],
-        "open_issues": 0
-      },
-      {
-        "name": "marblekilnwork/metamask-sniper-bot",
-        "description": "MetaMask, MetaMask Trading Bot, MetaMask Sniper Bot Copy Trade MEV CLI, Metamask Sniper Bot Open Source",
-        "stars": 376,
+        "name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+        "description": "Solana Memecoin Pump Fun Volume Booster Befalen helps your community track and boost token activity",
+        "stars": 176,
         "forks": 0,
-        "language": "TypeScript",
-        "created_at": "2026-11-30T04:27:25Z",
-        "updated_at": "2026-12-02T05:35:21Z",
-        "pushed_at": "2026-11-30T04:27:46Z",
-        "url": "https://github.com/marblekilnwork/metamask-sniper-bot",
+        "language": "HTML",
+        "created_at": "2026-11-27T15:47:48Z",
+        "updated_at": "2026-12-11T08:36:02Z",
+        "pushed_at": "2026-12-15T08:17:45Z",
+        "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
         "topics": [
+          "booster",
           "bot",
-          "bundler",
-          "cli",
-          "copy-trading",
-          "crypto-bot",
-          "metamask",
-          "metamask-2026",
-          "metamask-bot",
-          "metamask-github",
-          "metamask-portable",
-          "metamask-pro",
-          "metamask-sniper-bot",
-          "metamask-windows",
-          "mev-bot",
-          "sniper",
-          "sniper-bot",
-          "solana",
-          "solana-bot",
-          "solana-trading-bot",
-          "trading-bot"
+          "bump",
+          "fun",
+          "gmgn",
+          "jito-mev",
+          "memecoin",
+          "pump",
+          "solana-booster",
+          "solana-fun",
+          "volume"
         ],
         "open_issues": 0
       },
       {
-        "name": "Hayden72/meteora-sniper-bot",
-        "description": "Meteora Sniper Bot, Meteora Sniper Bot Windows, Meteora Sniper Bot, Meteora",
-        "stars": 316,
-        "forks": 14,
-        "language": "TypeScript",
-        "created_at": "2026-11-30T04:19:55Z",
-        "updated_at": "2026-12-02T05:35:20Z",
-        "pushed_at": "2026-12-02T05:31:46Z",
-        "url": "https://github.com/Hayden72/meteora-sniper-bot",
+        "name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+        "description": "Community-built Solana Pump.fun and Raydium sniper with Jito bundles, 0-block execution, anti-rug fi",
+        "stars": 165,
+        "forks": 0,
+        "language": "HTML",
+        "created_at": "2026-11-26T23:56:36Z",
+        "updated_at": "2026-12-13T08:19:27Z",
+        "pushed_at": "2026-12-16T01:00:13Z",
+        "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot",
         "topics": [
-          "meteora",
-          "meteora-2026",
-          "meteora-bot",
-          "meteora-github",
-          "meteora-portable",
-          "meteora-pro",
-          "meteora-sniper-bot",
-          "meteora-windows",
-          "sniper-bot",
-          "solana",
-          "solana-bot",
-          "solana-trading-bot"
+          "algorithmic-trading-quantitative",
+          "api-client",
+          "crypto-ai-2026",
+          "crypto-ai-agent",
+          "crypto-ai-desk",
+          "crypto-trade-automator",
+          "crypto-trading-bot-2026",
+          "crypto-trading-bot-latest",
+          "ed25519",
+          "listing-alerts",
+          "paper-trading-simulator",
+          "solana-memecoin-sniper-bot",
+          "solana-payout-api",
+          "solana-programmable",
+          "solana-token-launcher",
+          "solana-transactions",
+          "solanamemecoines",
+          "solanamevbot",
+          "unit-testing",
+          "watchdog"
+        ],
+        "open_issues": 0
+      },
+      {
+        "name": "ademgokce1/solana-token-swap-tutorial",
+        "description": "Solana Token Swap Tutorial: Jupiter V6, Jito bundles, ALTs, dynamic fees",
+        "stars": 164,
+        "forks": 0,
+        "language": "HTML",
+        "created_at": "2026-11-26T23:56:06Z",
+        "updated_at": "2026-12-01T23:04:07Z",
+        "pushed_at": "2026-12-15T20:35:04Z",
+        "url": "https://github.com/ademgokce1/solana-token-swap-tutorial",
+        "topics": [
+          "astralane",
+          "async-rust",
+          "axiom-client",
+          "axiom-trade",
+          "bash",
+          "eigenlayer",
+          "pushover-notifications",
+          "real-time-data",
+          "solana-web3-sdk",
+          "t3rn",
+          "trigger-word-detection",
+          "twitter-api",
+          "versioned-transactions"
+        ],
+        "open_issues": 0
+      },
+      {
+        "name": "apexwukong23-lgtm/blockrazor-docs",
+        "description": "BlockRazor Docs: English Guide to Solana, BNB Smart Chain, and Ethereum Transaction Infrastructure",
+        "stars": 163,
+        "forks": 0,
+        "language": "HTML",
+        "created_at": "2026-11-26T20:38:32Z",
+        "updated_at": "2026-12-01T23:03:09Z",
+        "pushed_at": "2026-12-15T20:33:08Z",
+        "url": "https://github.com/apexwukong23-lgtm/blockrazor-docs",
+        "topics": [
+          "backrun",
+          "base",
+          "blockchain",
+          "blockrazor",
+          "bnb-chain",
+          "bsc",
+          "ducumentation",
+          "ethereum",
+          "harmonic",
+          "jito",
+          "mev-protection",
+          "orderflow-auction",
+          "quant-trading-bot",
+          "robinhood-chain",
+          "rpc",
+          "searcher",
+          "web3",
+          "web3-wallet"
         ],
         "open_issues": 0
       }
     ],
     "recent_news": [
+      {
+        "source": "Helius Blog",
+        "title": "How Solana Is Going Post-Quantum: A Technical Overview",
+        "url": "https://www.helius.dev/blog/solana-quantum-readiness",
+        "published": "2026-12-09T17:00:00.000Z",
+        "summary": "How Solana is preparing for quantum computers and AI cryptanalysis: the PQ Key Registry, Ed25519-PoKoS, Vector, and Quantumglow"
+      },
       {
         "source": "Helius Blog",
         "title": "Agave 4.5 Update: All You Need to Know",
@@ -404,13 +403,6 @@
         "url": "https://www.helius.dev/blog/agave-v4-4",
         "published": "2026-10-28T00:00:00.000Z",
         "summary": "A roundup of the most important features and performance upgrades in the Solana Agave 4.4 validator client release."
-      },
-      {
-        "source": "Helius Blog",
-        "title": "The Price of Cheap Writes: How does RocksDB read?",
-        "url": "https://www.helius.dev/blog/rocksdb-read-path",
-        "published": "2026-10-19T17:00:00.000Z",
-        "summary": "RocksDB reads newest to oldest, stopping at the first version it finds. Learn how bloom filters, the block cache, and prefix seeks keep that search fast."
       }
     ]
   }
